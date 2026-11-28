@@ -1,0 +1,148 @@
+<!doctype html><html lang=en-us dir=ltr><head><meta charset=utf-8><meta name=viewport content="width=device-width"><link rel=icon href=/favicon.ico type=image/x-icon><title>FreeBSD | Carlos Chacin</title><meta name=color-scheme content="dark"><style>html{color:#fff;background-color:#161122}</style><meta name=author content="Carlos Chacin"><meta name=description content="My website for notes and posts."><meta name=apple-mobile-web-app-title content="Chacin.dev"><link rel=apple-touch-icon href=https://chacin.dev/images/icon_hu_98f489a83e5d3d6c.png><link rel=apple-touch-icon sizes=152x152 href=https://chacin.dev/images/icon_hu_9f63f340725fbe2d.png><link rel=apple-touch-icon sizes=180x180 href=https://chacin.dev/images/icon_hu_c5ecf1f369608da0.png><link rel=apple-touch-icon sizes=167x167 href=https://chacin.dev/images/icon_hu_1def56ea46446d7.png><link rel=icon sizes=196x196 href=https://chacin.dev/images/icon_hu_4e9e054fc6ac6e14.png><link rel=icon sizes=512x512 href=https://chacin.dev/images/icon_hu_cf7bf273f9f0da7a.png><meta property="og:url" content="https://chacin.dev/notes/freebsd/"><meta property="og:type" content="blog"><meta property="og:title" content="FreeBSD"><link rel=stylesheet href=/css/bundle.min.b34cc0da4a6a1e639752997ba646e7e3b8a3d68626e75f6362c163e301a520b6.css integrity="sha256-s0zA2kpqHmOXUpl7pkbn47ij1oYm519jYsFj4wGlILY=" crossorigin><link rel=stylesheet href=/fonts/yuseimagic/yuseimagic.min.7d8c5ccbd88d405385f9544157b4f007507ca846d41d1eb8461fb9e16e8af881.css integrity="sha256-fYxcy9iNQFOF+VRBV7TwB1B8qEbUHR64Rh+54W6K+IE=" crossorigin></head><body><header><div class=inner-header><nav tabindex=-1><a class=header-title href=/>Carlos Chacin</a><ul><li><a href=/blog/>Blog</a></li><li><a href=/categories/>Categories</a></li></ul></nav></div></header><main><div class=note><h1>FreeBSD</h1><div class=content><p><img src="https://upload.wikimedia.org/wikipedia/en/5/55/Bsd_daemon.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled" alt loading=lazy></p><h2 class=section-header id=installation><a class=section-header href=#installation>Installation</a></h2><p>The FreeBSD image can be downloaded directly from their website at
+<a href=https://www.freebsd.org/where/ target=_blank>freebsd.org</a>.
+A description for each image type is listed on the page.</p><h3 class=section-header id=verify-your-download><a class=section-header href=#verify-your-download>Verify Your Download</a></h3><p>Once downloaded, we need to verify that it&rsquo;s not corrupted and that it actually came from the FreeBSD developers.
+These can both be found through in a signed checksums file that&rsquo;s referenced in the download page.</p><p>Below is the checksum file for the FreeBSD 15.1 release.
+The first half contains the SHA256 sums for each image file.
+While the second half is the signed cryptographic signature
+of the file that we need to verify the origin.</p><p>By confirming the checksums came from the developers, we can use them to deduce if the image file also did.</p><div class=code-block><div class=code-block-tabs><div class=code-block-title><p>CHECKSUM.SHA256-FreeBSD-15.1-RELEASE-amd64.asc</p></div></div><div class=highlight title=CHECKSUM.SHA256-FreeBSD-15.1-RELEASE-amd64.asc><pre tabindex=0 class=chroma><code class=language-txt data-lang=txt><span class=line><span class=cl>-----BEGIN PGP SIGNED MESSAGE-----
+</span></span><span class=line><span class=cl>Hash: SHA512
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>SHA256 (FreeBSD-15.1-RELEASE-amd64-bootonly.iso) = 3e74120a59512cefc35840443bdd05087c8a010a27cf8a6fbb4f7450824f092e
+</span></span><span class=line><span class=cl>SHA256 (FreeBSD-15.1-RELEASE-amd64-bootonly.iso.xz) = 807b31dc257f8c1b3979cb48f875bc9e198f615ea1dbf5a5ab3a0fefc2115d5f
+</span></span><span class=line><span class=cl>SHA256 (FreeBSD-15.1-RELEASE-amd64-disc1.iso) = fa27646f05a1440fd26ffbb85e06a50bc86e128242a4e9cb7bb3ea76e1aa5fd9
+</span></span><span class=line><span class=cl>SHA256 (FreeBSD-15.1-RELEASE-amd64-disc1.iso.xz) = 7983bc92cf0e2098df8769c36ae471b235552ebe99733e0673fe7ad85c2e9950
+</span></span><span class=line><span class=cl>SHA256 (FreeBSD-15.1-RELEASE-amd64-dvd1.iso) = 027504262c65e096d78bd345d74905a8a7216bbb3c6155d55634ae8328f76c5d
+</span></span><span class=line><span class=cl>SHA256 (FreeBSD-15.1-RELEASE-amd64-dvd1.iso.xz) = 1aa52e114672753acd6734b588b586350c384fd720355bba679dafa5ce0c19f0
+</span></span><span class=line><span class=cl>SHA256 (FreeBSD-15.1-RELEASE-amd64-memstick.img) = 26c6d5de1156e7a99df920d047578b504c4899865d91b1156b1de1a0c5239eae
+</span></span><span class=line><span class=cl>SHA256 (FreeBSD-15.1-RELEASE-amd64-memstick.img.xz) = ab63c91cd501cedfa7a28020464f2991123ea599c061ca9080c4e453cb0a8e76
+</span></span><span class=line><span class=cl>SHA256 (FreeBSD-15.1-RELEASE-amd64-mini-memstick.img) = 61c4a454eb799bc92fcef375d434c0d48721951c598e4cb91b5aa8faa30d7a40
+</span></span><span class=line><span class=cl>SHA256 (FreeBSD-15.1-RELEASE-amd64-mini-memstick.img.xz) = 25602a32253ed7cbbb50007d43c48e2f4342b92985465a79d8808a2156179b3f
+</span></span><span class=line><span class=cl>-----BEGIN PGP SIGNATURE-----
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>iQIzBAEBCgAdFiEEglY7hNBiDtwN+4ZBOJfy4i5lrT8FAmotfnUACgkQOJfy4i5l
+</span></span><span class=line><span class=cl>rT+nzhAAl7ADU3kRw7r2UgjXzkcEdlRAr7hkYttzal8fLwzlxJZ9lLY94w8ZllGO
+</span></span><span class=line><span class=cl>0/u/iuAS14SNtq+T9GO2Mo+pfVAhUCZnW4/6ql82K8fWlMjMUSeqUNBvX9bjtsXR
+</span></span><span class=line><span class=cl>4iTuimEaWXMz/aFDkc6VP+OAYwLvqVMPRr3xrYHu5QWt225EvdeueidGiEYtlZvl
+</span></span><span class=line><span class=cl>xYSejg9Ug5b3MODEteoj5qAlhj61aDIdZqrc9SNaLnmtcc0tA1pQ1FQmIkZI3Gbh
+</span></span><span class=line><span class=cl>JMi+riMIgR7Rp7FVqnq4e0RucbCTw2NwXG5kem+nAbsUdumz8IuR7yp1Mpp4DaDE
+</span></span><span class=line><span class=cl>YRncMQKEQarGExZFePMmchVfBVsLSSp4Y3H7Px5DpY9yf2x3o3pbENF2EWqgVSqH
+</span></span><span class=line><span class=cl>Li6hZDj7fsdUMi54F+FaQVrV4E9SfAvl2LHsKoANTTRE62ZzhnsA+undREmdTT8t
+</span></span><span class=line><span class=cl>K4hneKOCnjLugpqama1UweiGTYZs7nkVA7zjRqhFztHaWtJ4BehlmzzmW3aIiBMI
+</span></span><span class=line><span class=cl>bHiqlZm40D81dcm9ZOX7T7T0JmKdMhB7YWqHJd0Sl3A2zrCgMlwQcNzrRTkSi9Dv
+</span></span><span class=line><span class=cl>EyEv5IOH8HEzK2dHqtXuTxcSUBI8DC4Y2I8JBvTRg7NxwcndOL45zvEaDF9qDuqz
+</span></span><span class=line><span class=cl>upkJacb704adRqiglSCqfsrZWWwLeNwMRAzV+c/isKHFOzh6Ts0=
+</span></span><span class=line><span class=cl>=tcc7
+</span></span><span class=line><span class=cl>-----END PGP SIGNATURE-----</span></span></code></pre></div></div><p>With the image and checksum files downloaded, all we&rsquo;re missing are the actual developer signatures
+to compare against. A text file with all the signatures can be found at
+<a href=https://docs.freebsd.org/en/articles/pgpkeys/ target=_blank>docs.freebsd.org/en/articles/pgpkeys</a>.</p><p>Now we can verify!</p><div class=code-block><div class=code-block-tabs><div class=code-block-lang><p>sh</p></div></div><div class=highlight><pre tabindex=0 class=chroma><code class=language-sh data-lang=sh><span class=line><span class=cl><span class=c1># Import trusted signatures from FreeBSD</span>
+</span></span><span class=line><span class=cl>gpg --import ./pgpkeys.txt
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=c1># Verify the checksums are official</span>
+</span></span><span class=line><span class=cl><span class=c1># Remember to ensure the key fingerprint is listed on the pgpkeys page!</span>
+</span></span><span class=line><span class=cl>gpg --verify CHECKSUM.SHA256-FreeBSD-15.1-RELEASE-amd64.asc
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=c1># See if one of the verified checksums match the image file.</span>
+</span></span><span class=line><span class=cl>sha256sum FreeBSD-15.1-RELEASE-amd64-disc1.iso <span class=p>|</span> grep -f ./CHECKSUM.SHA256-FreeBSD-15.1-RELEASE-amd64.asc</span></span></code></pre></div></div><h3 class=section-header id=install-on-a-computer><a class=section-header href=#install-on-a-computer>Install On A Computer</a></h3><p>From here it&rsquo;s better to follow the
+<a href=https://docs.freebsd.org/en/books/handbook/bsdinstall/ target=_blank>official documentation</a></p><h2 class=section-header id=post-install-configuration><a class=section-header href=#post-install-configuration>Post-Install Configuration</a></h2><h3 class=section-header id=firewall><a class=section-header href=#firewall>Firewall</a></h3><div class=code-block><div class=code-block-tabs><div class=code-block-lang><p>sh</p></div></div><div class=highlight><pre tabindex=0 class=chroma><code class=language-sh data-lang=sh><span class=line><span class=cl><span class=c1># Enable both service on boot</span>
+</span></span><span class=line><span class=cl>sysrc <span class=nv>pf_enable</span><span class=o>=</span>yes <span class=c1># appends pf_enable=&#34;yes&#34; to /etc/rc.conf</span>
+</span></span><span class=line><span class=cl>sysrc <span class=nv>pflog_enable</span><span class=o>=</span>yes <span class=c1># a pf logging service</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=c1># Start both services</span>
+</span></span><span class=line><span class=cl>service pf onestart
+</span></span><span class=line><span class=cl>service pflog onestart
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=c1># Add firewall rules</span>
+</span></span><span class=line><span class=cl>cat &gt; /etc/pf.conf <span class=s>&lt;&lt; &#39;EOF&#39;
+</span></span></span><span class=line><span class=cl><span class=s>#~~~~~~~~~~~~~~ Macros
+</span></span></span><span class=line><span class=cl><span class=s>ext_if=&#34;igc0&#34;
+</span></span></span><span class=line><span class=cl><span class=s>vpn_if=&#34;tailscale0&#34;
+</span></span></span><span class=line><span class=cl><span class=s>set skip on {tailscale0, lo0} # Ignore filtering on these devices (lo0 is localhost)
+</span></span></span><span class=line><span class=cl><span class=s>
+</span></span></span><span class=line><span class=cl><span class=s># Remove any TCP/IP packets too small to be valid. (prevents some connectivity problems)
+</span></span></span><span class=line><span class=cl><span class=s>scrub in
+</span></span></span><span class=line><span class=cl><span class=s>
+</span></span></span><span class=line><span class=cl><span class=s>block in # block all incoming traffic
+</span></span></span><span class=line><span class=cl><span class=s>pass out # all traffic is allowed to go out
+</span></span></span><span class=line><span class=cl><span class=s>
+</span></span></span><span class=line><span class=cl><span class=s># Allowed incoming TCP ports
+</span></span></span><span class=line><span class=cl><span class=s>pass in on $ext_if proto tcp from any to ($ext_if) port {22, 53, 80, 443}
+</span></span></span><span class=line><span class=cl><span class=s># Allowed incoming UDP ports
+</span></span></span><span class=line><span class=cl><span class=s>pass in on $ext_if proto udp to ($ext_if) port 53
+</span></span></span><span class=line><span class=cl><span class=s>
+</span></span></span><span class=line><span class=cl><span class=s>pass in on $ext_if inet proto icmp to ($ext_if) icmp-type { unreach, redir, timex, echoreq }
+</span></span></span><span class=line><span class=cl><span class=s>EOF</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=c1># Test firewall rules</span>
+</span></span><span class=line><span class=cl>pfctl -nf /etc/pf.conf  
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=c1># Apply firewall rules</span>
+</span></span><span class=line><span class=cl>pfctl -f /etc/pf.conf  </span></span></code></pre></div></div><h3 class=section-header id=jails><a class=section-header href=#jails>Jails</a></h3><div class=code-block><div class=code-block-tabs><div class=code-block-lang><p>sh</p></div></div><div class=highlight><pre tabindex=0 class=chroma><code class=language-sh data-lang=sh><span class=line><span class=cl><span class=c1># Start jails on boot</span>
+</span></span><span class=line><span class=cl>sysrc <span class=nv>jail_enable</span><span class=o>=</span>YES
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=c1># Jails start from everything listed in /etc/jails.conf</span>
+</span></span><span class=line><span class=cl><span class=c1># but you can override that behavior </span>
+</span></span><span class=line><span class=cl>sysrc <span class=nv>jail_list</span><span class=o>=</span><span class=s2>&#34;mariadb httpd&#34;</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=c1># Jails are stopped in the order they&#39;re started</span>
+</span></span><span class=line><span class=cl><span class=c1># but you have the option to reverse it</span>
+</span></span><span class=line><span class=cl>sycsrc <span class=nv>jail_reverse_stop</span><span class=o>=</span>YES
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=c1># If startup order isn&#39;t important</span>
+</span></span><span class=line><span class=cl>sysrc <span class=nv>jail_parallel_start</span><span class=o>=</span><span class=s2>&#34;YES&#34;</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=c1># Create a Jail directory tree</span>
+</span></span><span class=line><span class=cl>zfs create -o <span class=nv>mountpoint</span><span class=o>=</span>/jail zroot/jail
+</span></span><span class=line><span class=cl>zfs create zroot/jail/media <span class=c1># contains the compressed files of the downloaded userlands.</span>
+</span></span><span class=line><span class=cl>zfs create zroot/jail/templates <span class=c1># contains the templates when using Thin Jails.</span>
+</span></span><span class=line><span class=cl>zfs create zroot/jail/containers <span class=c1># contains the jails.</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=c1>## Creating a jail called &#34;classic&#34; ##</span>
+</span></span><span class=line><span class=cl>mkdir /jail/containers/classic
+</span></span><span class=line><span class=cl><span class=c1># chflags -R 0 ./classic &amp;&amp; rm -r ./classic # if you ever need to delete this folder and a permission issue stops you.</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=c1># traditional option 1: Download userland the jail will use. Should never be above host version.</span>
+</span></span><span class=line><span class=cl>fetch https://download.freebsd.org/releases/amd64/amd64/15.1-RELEASE/base.txz -o /jail/media/15.1-RELEASE-base.txz
+</span></span><span class=line><span class=cl>tar -xf ./15.1-RELEASE-base.txz -C /jail/containers/classic
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=c1># traditional option 2: you use bsdinstall.</span>
+</span></span><span class=line><span class=cl>bsdinstall jail /jail/containers/classic
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=c1># new option 3: you install userland from the pkg repository</span>
+</span></span><span class=line><span class=cl><span class=c1># NOTE: This uses pkg instead of freebsd-update</span>
+</span></span><span class=line><span class=cl>pkg --rootdir /jail/containers/classic install -r FreeBSD-base FreeBSD-set-base-jail
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=c1># Copy over host timezone and dns files</span>
+</span></span><span class=line><span class=cl>cp /etc/resolv.conf /jail/containers/classic/etc/resolv.conf
+</span></span><span class=line><span class=cl>cp /etc/localtime /jail/containers/classic/etc/localtime
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=c1># Update jail to latest patch</span>
+</span></span><span class=line><span class=cl><span class=c1># - traditional</span>
+</span></span><span class=line><span class=cl>freebsd-update --currently-running 15.1 -b /jail/containers/classic/ fetch install
+</span></span><span class=line><span class=cl><span class=c1># - new</span>
+</span></span><span class=line><span class=cl>pkg -r /jail/containers/pkgjail update
+</span></span><span class=line><span class=cl>pkg -r /jail/containers/pkgjail upgrade
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=c1># Create the jail configuration:</span>
+</span></span><span class=line><span class=cl>cat &gt; /etc/jail.conf.d/classic.conf <span class=s>&lt;&lt; &#39;EOF&#39;
+</span></span></span><span class=line><span class=cl><span class=s>classic {
+</span></span></span><span class=line><span class=cl><span class=s>  # STARTUP/LOGGING
+</span></span></span><span class=line><span class=cl><span class=s>  exec.start = &#34;/bin/sh /etc/rc&#34;;
+</span></span></span><span class=line><span class=cl><span class=s>  exec.stop = &#34;/bin/sh /etc/rc.shutdown&#34;;
+</span></span></span><span class=line><span class=cl><span class=s>  exec.consolelog = &#34;/var/log/jail_console_${name}.log&#34;;
+</span></span></span><span class=line><span class=cl><span class=s>
+</span></span></span><span class=line><span class=cl><span class=s>  # PERMISSIONS
+</span></span></span><span class=line><span class=cl><span class=s>  allow.raw_sockets;
+</span></span></span><span class=line><span class=cl><span class=s>  exec.clean;
+</span></span></span><span class=line><span class=cl><span class=s>  mount.devfs;
+</span></span></span><span class=line><span class=cl><span class=s>
+</span></span></span><span class=line><span class=cl><span class=s>  # HOSTNAME/PATH
+</span></span></span><span class=line><span class=cl><span class=s>  host.hostname = &#34;${name}&#34;;
+</span></span></span><span class=line><span class=cl><span class=s>  path = &#34;/jail/containers/${name}&#34;;
+</span></span></span><span class=line><span class=cl><span class=s>
+</span></span></span><span class=line><span class=cl><span class=s>  # NETWORK
+</span></span></span><span class=line><span class=cl><span class=s>  # ip4.addr = 192.168.1.151;
+</span></span></span><span class=line><span class=cl><span class=s>  interface = igc0;
+</span></span></span><span class=line><span class=cl><span class=s>}
+</span></span></span><span class=line><span class=cl><span class=s>EOF</span></span></span></code></pre></div></div></div></div></main><footer><div class=inner-footer><div class=left-footer><p><span style=font-family:sans-serif>©</span>2026 Carlos Chacin</p><p>Built With: <a href=https://gohugo.io/ target=_blank>Hugo</a></p></div><div class=right-footer><p>Page Version: <a target=_blank href=https://codeberg.org/Hermitter/chacin.dev/commit/7151387a7e5d7e264db6795d53a2a7a109803a0a>7151387</a></p><p>Title Font: <a target=_blank href=https://github.com/tanukifont/YuseiMagic>YuseiMagic</a></p></div></div></footer></body></html>
